@@ -54,4 +54,4 @@ Este theme es el punto de partida del workshop. Header, footer, home y minicart 
 | `store/blocks/header/components/minicart.jsonc` | La instancia `free-shipping-bar#minicart` y su posición dentro del minicart (Paso 2). |
 | `styles/css/header/experimentality.store-components.css` | Los estilos de la barra con CSS handles (Paso 5). |
 
-La guía paso a paso es `Sesion-03-Workshop-Barra-Envio-Gratis.pdf`.
+La guía paso a paso es `Sesion-04-Workshop-Barra-Envio-Gratis.pdf`.
