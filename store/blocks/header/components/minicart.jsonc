@@ -21,8 +21,17 @@
   // Content: empty state when there are no items, otherwise list + footer
   "minicart-base-content#header": {
     "blocks": ["minicart-empty-state#header"],
-    "children": ["minicart-product-list#header", "flex-layout.row#minicart-footer"]
+    "children": [
+      // WORKSHOP · Paso 2: insert "free-shipping-bar#minicart" here,
+      // as the first child, so the bar shows above the products.
+      "minicart-product-list#header",
+      "flex-layout.row#minicart-footer"
+    ]
   },
+
+  // WORKSHOP · Paso 2: declare the free-shipping-bar#minicart instance here
+  // with its initial props (threshold, messages). The block comes from
+  // experimentality.store-components, already listed in manifest.json.
 
   // Items in the cart (product-list comes from vtex.product-list)
   "minicart-product-list#header": {

@@ -44,3 +44,14 @@ Reemplaza `experimentality` por el nombre de la cuenta en:
 1. `manifest.json` de las dos apps (`vendor`).
 2. La dependencia del theme: `{vendor}.store-components`.
 3. Los archivos `styles/css/**/experimentality.store-components.css` → `{vendor}.store-components.css`.
+
+## Workshop: barra de envío gratis (rama `workshop/free-shipping-base`)
+
+Esta rama es el punto de partida del workshop. Header, footer, home y minicart ya están listos; en el workshop solo se inserta el bloque `free-shipping-bar`. Busca los comentarios `WORKSHOP` para saber dónde va cada cosa:
+
+| Archivo | Qué se agrega |
+| --- | --- |
+| `store/blocks/header/components/minicart.jsonc` | La instancia `free-shipping-bar#minicart` y su posición dentro del minicart (Paso 2). |
+| `styles/css/header/experimentality.store-components.css` | Los estilos de la barra con CSS handles (Paso 5). |
+
+La guía paso a paso es `Sesion-03-Workshop-Barra-Envio-Gratis.pdf`.
