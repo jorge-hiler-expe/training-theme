@@ -1,0 +1,16 @@
+/* Footer rows: three link columns and the copyright line */
+.flexRow--footer-links {
+  background-color: #101f38;
+  margin-top: 4rem;
+}
+
+.flexRowContent--footer-links {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1rem 2rem;
+}
+
+.flexRow--footer-copyright {
+  background-color: #0b1628;
+  padding: 1rem;
+}

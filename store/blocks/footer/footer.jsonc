@@ -1,0 +1,63 @@
+{
+  // Footer: rendered on every page by vtex.store-footer.
+  "footer": {
+    "blocks": ["footer-layout.desktop", "footer-layout.mobile"]
+  },
+
+  "footer-layout.desktop": {
+    "children": ["flex-layout.row#footer-links", "flex-layout.row#footer-copyright"]
+  },
+
+  "footer-layout.mobile": {
+    "children": ["flex-layout.row#footer-links", "flex-layout.row#footer-copyright"]
+  },
+
+  // Three columns of links
+  "flex-layout.row#footer-links": {
+    "children": [
+      "rich-text#footer-store",
+      "rich-text#footer-help",
+      "rich-text#footer-contact"
+    ],
+    "props": {
+      "blockClass": "footer-links"
+    }
+  },
+
+  "rich-text#footer-store": {
+    "props": {
+      "text": "**Store**\n\n[Home](/)\n\n[All products](/s)\n\n[Cities](/cities)",
+      "blockClass": "footer"
+    }
+  },
+
+  "rich-text#footer-help": {
+    "props": {
+      "text": "**Help**\n\n[Shipping](/)\n\n[Returns](/)",
+      "blockClass": "footer"
+    }
+  },
+
+  "rich-text#footer-contact": {
+    "props": {
+      "text": "**Contact**\n\nhello@trainingstore.com\n\nMon to Fri, 8am to 6pm",
+      "blockClass": "footer"
+    }
+  },
+
+  "flex-layout.row#footer-copyright": {
+    "children": ["rich-text#footer-copyright"],
+    "props": {
+      "blockClass": "footer-copyright"
+    }
+  },
+
+  "rich-text#footer-copyright": {
+    "props": {
+      "text": "© 2026 Training Store. Built with VTEX IO.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "footer-copyright"
+    }
+  }
+}

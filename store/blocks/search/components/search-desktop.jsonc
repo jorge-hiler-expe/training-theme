@@ -1,0 +1,44 @@
+{
+  "search-result-layout.desktop": {
+    "children": [
+      "breadcrumb.search",
+      "search-title.v2",
+      "flex-layout.row#search-top",
+      "flex-layout.row#search-results",
+      "search-fetch-more"
+    ],
+    "props": {
+      "pagination": "show-more",
+      "preventRouteChange": true
+    }
+  },
+
+  // Total of products on the left, sort selector on the right
+  "flex-layout.row#search-top": {
+    "children": ["total-products.v2", "order-by.v2"],
+    "props": {
+      "blockClass": "search-top",
+      "preventHorizontalStretch": true
+    }
+  },
+
+  // Filters column (20%) + product grid
+  "flex-layout.row#search-results": {
+    "children": ["flex-layout.col#search-filters", "flex-layout.col#search-gallery"],
+    "props": {
+      "blockClass": "search-results",
+      "colGap": 5
+    }
+  },
+
+  "flex-layout.col#search-filters": {
+    "children": ["filter-navigator.v3"],
+    "props": {
+      "width": "20%"
+    }
+  },
+
+  "flex-layout.col#search-gallery": {
+    "children": ["search-content"]
+  }
+}

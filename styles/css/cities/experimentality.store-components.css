@@ -1,0 +1,27 @@
+/*
+ * City list from experimentality.store-components.
+ * File name = app that owns the handles: {vendor}.{app}.css
+ */
+.cityList {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.cityListTitle {
+  color: #101f38;
+}
+
+.cityListItem {
+  min-width: 200px;
+  background-color: #f4fbfe;
+  border-color: #d5e3ea;
+  transition: transform 0.2s ease;
+}
+
+.cityListItem:hover {
+  transform: translateY(-2px);
+}
+
+.cityListName {
+  color: #066984;
+}

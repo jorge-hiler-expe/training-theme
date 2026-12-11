@@ -1,0 +1,9 @@
+{
+  "flex-layout.row#product-description": {
+    "children": ["product-description"],
+    "props": {
+      "blockClass": "product-description",
+      "marginBottom": 8
+    }
+  }
+}

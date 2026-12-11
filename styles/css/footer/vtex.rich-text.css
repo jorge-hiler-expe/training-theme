@@ -1,0 +1,26 @@
+/* Footer texts (blockClass "footer" and "footer-copyright") */
+.paragraph--footer {
+  color: #b5bac1;
+  font-size: 0.875rem;
+  margin: 0 0 0.5rem;
+}
+
+.strong--footer {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.link--footer {
+  color: #b5bac1;
+  text-decoration: none;
+}
+
+.link--footer:hover {
+  color: #0bbef0;
+}
+
+.paragraph--footer-copyright {
+  color: #8a909a;
+  font-size: 0.75rem;
+  margin: 0;
+}

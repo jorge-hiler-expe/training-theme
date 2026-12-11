@@ -1,0 +1,18 @@
+{
+  // Section title above the product shelf
+  "flex-layout.row#home-title": {
+    "children": ["rich-text#home-title"],
+    "props": {
+      "blockClass": "section"
+    }
+  },
+
+  "rich-text#home-title": {
+    "props": {
+      "text": "## Featured products\nOur best sellers this week.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "section-title"
+    }
+  }
+}

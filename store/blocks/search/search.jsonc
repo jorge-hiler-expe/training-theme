@@ -1,0 +1,37 @@
+{
+  // Search and category pages (/s?q=..., /{department}, /{category}...).
+  // Templates like store.search#category fall back to store.search when not declared.
+  "store.search": {
+    "blocks": ["search-result-layout"]
+  },
+
+  "search-result-layout": {
+    "blocks": [
+      "search-result-layout.desktop", // components/search-desktop.jsonc
+      "search-result-layout.mobile",  // components/search-mobile.jsonc
+      "search-not-found-layout"       // below
+    ]
+  },
+
+  // Shared by desktop and mobile: the grid of products
+  "search-content": {
+    "blocks": ["gallery", "not-found"]
+  },
+
+  "gallery": {
+    "blocks": ["product-summary.shelf#default"]
+  },
+
+  "search-not-found-layout": {
+    "children": ["rich-text#search-not-found"]
+  },
+
+  "rich-text#search-not-found": {
+    "props": {
+      "text": "## No products found\nTry another search term.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "section-title"
+    }
+  }
+}

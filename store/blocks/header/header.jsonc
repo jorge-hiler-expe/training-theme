@@ -1,0 +1,48 @@
+{
+  // Header: rendered on every page by vtex.store-header.
+  // Desktop and mobile share the same row in this basic example.
+  "header": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+
+  // vtex.store renders "header.full" on the main templates (home, PDP, search).
+  // If the theme does not declare it, the default header of vtex.store-header is used.
+  "header.full": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+
+  "header-layout.desktop": {
+    "children": ["flex-layout.row#header"]
+  },
+
+  "header-layout.mobile": {
+    "children": ["flex-layout.row#header"]
+  },
+
+  "flex-layout.row#header": {
+    "children": ["logo#header", "search-bar#header", "minicart.v2#header"],
+    "props": {
+      "blockClass": "header",
+      "preventHorizontalStretch": true,
+      "colSizing": "auto"
+    }
+  },
+
+  "logo#header": {
+    "props": {
+      "title": "Training Store",
+      "url": "assets/images/logo.svg",
+      "href": "/",
+      "width": "160"
+    }
+  },
+
+  "search-bar#header": {
+    "props": {
+      "placeholder": "Search products",
+      "blockClass": "header"
+    }
+  }
+
+  // "minicart.v2#header" is declared in components/minicart.jsonc
+}

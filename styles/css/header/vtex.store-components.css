@@ -1,0 +1,8 @@
+/* Logo and search bar, both from vtex.store-components */
+.logoImage {
+  display: block;
+}
+
+.searchBarContainer--header {
+  min-width: 320px;
+}

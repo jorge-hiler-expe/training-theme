@@ -1,0 +1,35 @@
+{
+  // Main banner: a list of images rendered inside a slider.
+  // Images live in /assets and are editable later from the Site Editor.
+  "list-context.image-list#home-hero": {
+    "children": ["slider-layout#home-hero"],
+    "props": {
+      "images": [
+        {
+          "image": "assets/images/banner-desktop.svg",
+          "mobileImage": "assets/images/banner-mobile.svg",
+          "description": "Training Store main banner",
+          "link": {
+            "url": "/s",
+            "title": "See all products"
+          }
+        }
+      ]
+    }
+  },
+
+  "slider-layout#home-hero": {
+    "props": {
+      "blockClass": "home-hero",
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "desktopOnly",
+      "showPaginationDots": "always",
+      "fullWidth": true
+    }
+  }
+}

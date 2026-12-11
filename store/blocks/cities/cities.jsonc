@@ -1,0 +1,46 @@
+{
+  // Custom page. "store.custom#cities" is a new template;
+  // its URL (/cities) is declared in store/routes.json.
+  "store.custom#cities": {
+    "blocks": [
+      "city-list#cities",
+      "city-list#cities",
+      "city-list#cities",
+      "city-list#cities"
+    ]
+  },
+  // React block from experimentality.store-components.
+  // These props are the initial content: the list can then be edited in the Site Editor.
+  "city-list#cities": {
+    "props": {
+      "title": "Cities where we deliver",
+      "cities": [
+        {
+          "__editorItemTitle": "Santo Domingo",
+          "name": "Santo Domingo",
+          "region": "Distrito Nacional"
+        },
+        {
+          "__editorItemTitle": "Santiago de los Caballeros",
+          "name": "Santiago de los Caballeros",
+          "region": "Santiago"
+        },
+        {
+          "__editorItemTitle": "La Romana",
+          "name": "La Romana",
+          "region": "La Romana"
+        },
+        {
+          "__editorItemTitle": "Punta Cana",
+          "name": "Punta Cana",
+          "region": "La Altagracia"
+        },
+        {
+          "__editorItemTitle": "Puerto Plata",
+          "name": "Puerto Plata",
+          "region": "Puerto Plata"
+        }
+      ]
+    }
+  }
+}

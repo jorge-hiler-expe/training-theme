@@ -1,0 +1,21 @@
+/* PDP rows: breadcrumb, main (images + info) and description */
+.flexRowContent--product-breadcrumb,
+.flexRowContent--product-main,
+.flexRowContent--product-description {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.flexRowContent--product-breadcrumb {
+  padding-top: 1.5rem;
+  padding-bottom: 1rem;
+}
+
+.flexCol--product-info {
+  justify-content: flex-start;
+}
+
+.flexRowContent--product-description {
+  padding-top: 2rem;
+}

@@ -1,0 +1,104 @@
+{
+  // Minicart: cart icon that opens a side drawer with the cart content
+  // and a button that takes the shopper to the checkout.
+  // Based on the default composition documented by VTEX for minicart.v2.
+  "minicart.v2#header": {
+    "props": {
+      "variation": "drawer",
+      "drawerSlideDirection": "rightToLeft",
+      "backdropMode": "visible",
+      "MinicartIcon": "icon-cart#minicart"
+    },
+    "children": ["minicart-base-content#header"]
+  },
+
+  "icon-cart#minicart": {
+    "props": {
+      "size": 24
+    }
+  },
+
+  // Content: empty state when there are no items, otherwise list + footer
+  "minicart-base-content#header": {
+    "blocks": ["minicart-empty-state#header"],
+    "children": ["minicart-product-list#header", "flex-layout.row#minicart-footer"]
+  },
+
+  // Items in the cart (product-list comes from vtex.product-list)
+  "minicart-product-list#header": {
+    "blocks": ["product-list#minicart"]
+  },
+
+  "product-list#minicart": {
+    "blocks": ["product-list-content-mobile"]
+  },
+
+  // Footer: totals + checkout button
+  "flex-layout.row#minicart-footer": {
+    "children": ["flex-layout.col#minicart-footer"],
+    "props": {
+      "blockClass": "minicart-footer"
+    }
+  },
+
+  "flex-layout.col#minicart-footer": {
+    "children": ["minicart-summary#header", "minicart-checkout-button#header"]
+  },
+
+  "minicart-summary#header": {
+    "blocks": ["checkout-summary.compact#minicart"]
+  },
+
+  "checkout-summary.compact#minicart": {
+    "children": ["summary-totalizers#minicart"],
+    "props": {
+      "totalizersToShow": ["Items", "Discounts"]
+    }
+  },
+
+  "summary-totalizers#minicart": {
+    "props": {
+      "showTotal": true,
+      "showDeliveryTotal": false
+    }
+  },
+
+  // Sends the shopper to the cart step of the checkout
+  "minicart-checkout-button#header": {
+    "props": {
+      "finishShoppingButtonLink": "/checkout/#/cart"
+    }
+  },
+
+  // Empty state
+  "minicart-empty-state#header": {
+    "children": ["flex-layout.row#minicart-empty-state"]
+  },
+
+  "flex-layout.row#minicart-empty-state": {
+    "children": ["flex-layout.col#minicart-empty-state"]
+  },
+
+  "flex-layout.col#minicart-empty-state": {
+    "children": ["icon-cart#minicart-empty-state", "rich-text#minicart-empty-state"],
+    "props": {
+      "horizontalAlign": "center",
+      "verticalAlign": "middle",
+      "rowGap": 5
+    }
+  },
+
+  "icon-cart#minicart-empty-state": {
+    "props": {
+      "size": 64
+    }
+  },
+
+  "rich-text#minicart-empty-state": {
+    "props": {
+      "text": "Your cart is empty.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER"
+    }
+  }
+}

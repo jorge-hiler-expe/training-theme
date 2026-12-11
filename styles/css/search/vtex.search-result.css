@@ -1,0 +1,9 @@
+/* Search result container and gallery items */
+.searchResultContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.galleryItem {
+  padding: 0.5rem;
+}

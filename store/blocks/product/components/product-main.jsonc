@@ -1,0 +1,42 @@
+{
+  // Two columns: images on the left, buying information on the right
+  "flex-layout.row#product-main": {
+    "children": ["flex-layout.col#product-images", "flex-layout.col#product-info"],
+    "props": {
+      "blockClass": "product-main",
+      "colGap": 7,
+      "marginBottom": 6
+    }
+  },
+
+  "flex-layout.col#product-images": {
+    "children": ["product-images"],
+    "props": {
+      "width": "60%",
+      "blockClass": "product-images"
+    }
+  },
+
+  "product-images": {
+    "props": {
+      "displayThumbnailsArrows": true,
+      "aspectRatio": "1:1"
+    }
+  },
+
+  "flex-layout.col#product-info": {
+    "children": [
+      "vtex.store-components:product-name", // app prefix: vtex.product-list also exports "product-name"
+      "product-short-name",                 // custom block from experimentality.store-components
+      "product-list-price",
+      "product-selling-price",
+      "sku-selector",
+      "product-quantity",
+      "add-to-cart-button"
+    ],
+    "props": {
+      "blockClass": "product-info",
+      "rowGap": 3
+    }
+  }
+}

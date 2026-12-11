@@ -1,0 +1,5 @@
+/* Row with the two links to /cities */
+.flexRowContent--home-cities-links {
+  align-items: center;
+  padding: 3rem 1rem 0;
+}

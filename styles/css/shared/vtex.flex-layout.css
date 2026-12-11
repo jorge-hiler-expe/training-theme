@@ -1,0 +1,9 @@
+/*
+ * Generic section wrapper (blockClass "section"):
+ * centers the content and limits its width. Reused by the home rows.
+ */
+.flexRowContent--section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

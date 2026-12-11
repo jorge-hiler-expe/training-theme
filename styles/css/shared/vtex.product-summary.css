@@ -1,0 +1,27 @@
+/* Product card (product-summary.shelf#default, blockClass "default") */
+.container--default {
+  height: 100%;
+}
+
+.element--default {
+  border: 1px solid #e3e4e6;
+  border-radius: 12px;
+  padding: 1rem;
+  height: 100%;
+  transition: box-shadow 0.2s ease;
+}
+
+.element--default:hover {
+  box-shadow: 0 8px 24px rgba(16, 31, 56, 0.12);
+}
+
+.nameContainer--default {
+  justify-content: flex-start;
+  min-height: 3rem;
+}
+
+.productBrand--default {
+  color: #101f38;
+  font-size: 1rem;
+  font-weight: 600;
+}

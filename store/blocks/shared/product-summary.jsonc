@@ -1,0 +1,25 @@
+{
+  // Product card reused by the home shelf and the search gallery.
+  // Declaring it once keeps every product card consistent.
+  "product-summary.shelf#default": {
+    "children": [
+      "product-summary-image#default",
+      "product-summary-name",
+      "product-summary-space",
+      "product-list-price",
+      "product-selling-price",
+      "add-to-cart-button"
+    ],
+    "props": {
+      "blockClass": "default"
+    }
+  },
+
+  "product-summary-image#default": {
+    "props": {
+      "showBadge": false,
+      "aspectRatio": "1:1",
+      "maxHeight": 240
+    }
+  }
+}

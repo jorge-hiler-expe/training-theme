@@ -1,0 +1,18 @@
+{
+  // Product detail page (PDP): /{product-slug}/p
+  // The template only lists the rows; each row lives in ./components.
+  "store.product": {
+    "children": [
+      "flex-layout.row#product-breadcrumb", // below
+      "flex-layout.row#product-main",       // components/product-main.jsonc
+      "flex-layout.row#product-description" // components/product-description.jsonc
+    ]
+  },
+
+  "flex-layout.row#product-breadcrumb": {
+    "children": ["breadcrumb"],
+    "props": {
+      "blockClass": "product-breadcrumb"
+    }
+  }
+}

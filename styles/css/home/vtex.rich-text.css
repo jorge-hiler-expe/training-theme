@@ -1,0 +1,10 @@
+/* Markdown link to /cities (blockClass "home-cities-link") */
+.paragraph--home-cities-link {
+  margin: 0;
+  color: #545353;
+}
+
+.link--home-cities-link {
+  color: #066984;
+  font-weight: 700;
+}

@@ -1,0 +1,13 @@
+/* Product name and description, from vtex.store-components */
+.productBrand {
+  color: #101f38;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.productDescriptionTitle {
+  color: #101f38;
+  font-size: 1.5rem;
+  border-bottom: 3px solid #0bbef0;
+  padding-bottom: 0.5rem;
+}

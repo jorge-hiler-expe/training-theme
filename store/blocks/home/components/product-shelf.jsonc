@@ -1,0 +1,36 @@
+{
+  // Product carousel (shelf):
+  // list-context.product-list fetches the products,
+  // product-summary.shelf#default draws each card (shared/product-summary.jsonc),
+  // slider-layout turns the list into a carousel.
+  "flex-layout.row#home-shelf": {
+    "children": ["list-context.product-list#home-shelf"],
+    "props": {
+      "blockClass": "section"
+    }
+  },
+
+  "list-context.product-list#home-shelf": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#home-shelf"],
+    "props": {
+      "orderBy": "OrderByTopSaleDESC",
+      "maxItems": 10,
+      "hideUnavailableItems": true
+    }
+  },
+
+  "slider-layout#home-shelf": {
+    "props": {
+      "blockClass": "home-shelf",
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 2,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "desktopOnly",
+      "showPaginationDots": "mobileOnly"
+    }
+  }
+}

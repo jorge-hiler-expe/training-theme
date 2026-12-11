@@ -1,0 +1,21 @@
+/* Hero banner slider (blockClass "home-hero") */
+.paginationDotsContainer--home-hero {
+  bottom: 1rem;
+}
+
+.paginationDot--home-hero {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.paginationDot--home-hero.paginationDot--isActive {
+  background-color: #ffffff;
+}
+
+/* Product shelf slider (blockClass "home-shelf") */
+.sliderLayoutContainer--home-shelf {
+  padding: 0 2rem;
+}
+
+.slide--home-shelf {
+  padding: 0 0.5rem;
+}

@@ -1,0 +1,34 @@
+{
+  // Two ways to link to the custom page /cities (store.custom#cities)
+  "flex-layout.row#home-cities-links": {
+    "children": ["link#home-cities", "rich-text#home-cities-link"],
+    "props": {
+      "blockClass": "home-cities-links",
+      "preventHorizontalStretch": true,
+      "horizontalAlign": "center",
+      "colGap": 5
+    }
+  },
+
+  // 1. vtex.store-link: a link rendered as a button
+  "link#home-cities": {
+    "props": {
+      "href": "/cities",
+      "label": "See delivery cities",
+      "displayMode": "button",
+      "buttonProps": {
+        "variant": "primary",
+        "size": "regular"
+      },
+      "blockClass": "home-cities"
+    }
+  },
+
+  // 2. vtex.rich-text: a Markdown link, [text](url)
+  "rich-text#home-cities-link": {
+    "props": {
+      "text": "Do we deliver to your city? [Check the list](/cities)",
+      "blockClass": "home-cities-link"
+    }
+  }
+}

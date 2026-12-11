@@ -1,0 +1,7 @@
+/* Short name under the product name (custom block product-short-name) */
+.productShortName {
+  color: #066984;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

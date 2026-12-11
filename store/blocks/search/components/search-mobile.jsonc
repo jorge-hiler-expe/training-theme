@@ -1,0 +1,26 @@
+{
+  "search-result-layout.mobile": {
+    "children": [
+      "breadcrumb.search",
+      "search-title.v2",
+      "flex-layout.row#search-mobile-actions",
+      "total-products.v2",
+      "search-content",
+      "search-fetch-more"
+    ],
+    "props": {
+      "pagination": "show-more",
+      "mobileLayout": {
+        "mode1": "normal"
+      }
+    }
+  },
+
+  // Sort and filter buttons side by side
+  "flex-layout.row#search-mobile-actions": {
+    "children": ["order-by.v2", "filter-navigator.v3"],
+    "props": {
+      "blockClass": "search-mobile-actions"
+    }
+  }
+}

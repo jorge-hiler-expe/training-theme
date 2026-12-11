@@ -1,0 +1,10 @@
+/* Prices, shared by the product card and the PDP */
+.listPrice {
+  color: #8a909a;
+  font-size: 0.875rem;
+}
+
+.sellingPrice {
+  color: #101f38;
+  font-weight: 700;
+}

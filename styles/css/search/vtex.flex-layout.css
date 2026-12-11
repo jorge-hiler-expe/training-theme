@@ -1,0 +1,13 @@
+/* Search page rows */
+.flexRowContent--search-top,
+.flexRowContent--search-results {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.flexRowContent--search-top {
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+}

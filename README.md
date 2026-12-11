@@ -1,0 +1,46 @@
+# training-theme
+
+Store theme de la capacitación VTEX IO de Sirena: home, PDP, búsqueda, header con minicart, footer y una página propia (`/cities`).
+
+- **Builders:** `store`, `styles`, `assets`
+- **Vendor:** `experimentality`. Cámbialo por el nombre de la cuenta donde vas a linkear.
+- **Depende de** `experimentality.store-components` (los bloques React propios).
+
+```
+training-theme/
+├── manifest.json
+├── assets/images/           Banner y logo
+├── store/
+│   ├── routes.json          Ruta propia: /cities → store.custom#cities
+│   └── blocks/
+│       ├── header/          Logo, buscador y minicart (components/minicart.jsonc)
+│       ├── footer/          Footer básico
+│       ├── home/            store.home: banner, título, vitrina y enlaces a /cities
+│       ├── product/         store.product (PDP)
+│       ├── search/          store.search (búsqueda y categorías)
+│       ├── cities/          store.custom#cities con city-list
+│       └── shared/          Tarjeta de producto compartida
+└── styles/css/              Una carpeta por página y un CSS por app ({vendor}.{app}.css)
+```
+
+## Cómo linkear
+
+Siempre en un workspace de desarrollo, nunca en `master`. Primero linkea `store-components`; el theme no compila hasta que esa app esté linkeada o instalada.
+
+```powershell
+vtex use tunombre
+```
+
+```powershell
+vtex link
+```
+
+Páginas: `/` (home), `/{producto}/p` (PDP), `/s?q=termino` (búsqueda) y `/cities`.
+
+## Si cambias el vendor
+
+Reemplaza `experimentality` por el nombre de la cuenta en:
+
+1. `manifest.json` de las dos apps (`vendor`).
+2. La dependencia del theme: `{vendor}.store-components`.
+3. Los archivos `styles/css/**/experimentality.store-components.css` → `{vendor}.store-components.css`.

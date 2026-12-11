@@ -1,0 +1,16 @@
+/*
+ * Header row (flex-layout.row#header, blockClass "header").
+ * flex-layout handles: flexRow, flexRowContent, flexCol, flexColChild.
+ */
+.flexRow--header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e3e4e6;
+}
+
+.flexRowContent--header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}

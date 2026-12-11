@@ -1,0 +1,12 @@
+{
+  // Home template ("/"). It only lists the sections;
+  // each section is declared in its own file under ./components.
+  "store.home": {
+    "blocks": [
+      "list-context.image-list#home-hero", // components/hero-banner.jsonc
+      "flex-layout.row#home-title",        // components/section-title.jsonc
+      "flex-layout.row#home-shelf",        // components/product-shelf.jsonc
+      "flex-layout.row#home-cities-links"  // components/cities-links.jsonc
+    ]
+  }
+}

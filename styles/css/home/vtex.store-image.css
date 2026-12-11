@@ -1,0 +1,5 @@
+/* Banner images rendered by list-context.image-list */
+.imageElement {
+  width: 100%;
+  object-fit: cover;
+}
