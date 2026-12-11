@@ -45,9 +45,9 @@ Reemplaza `experimentality` por el nombre de la cuenta en:
 2. La dependencia del theme: `{vendor}.store-components`.
 3. Los archivos `styles/css/**/experimentality.store-components.css` → `{vendor}.store-components.css`.
 
-## Workshop: barra de envío gratis (rama `workshop/free-shipping-base`)
+## Workshop: barra de envío gratis
 
-Esta rama es el punto de partida del workshop. Header, footer, home y minicart ya están listos; en el workshop solo se inserta el bloque `free-shipping-bar`. Busca los comentarios `WORKSHOP` para saber dónde va cada cosa:
+Este theme es el punto de partida del workshop. Header, footer, home y minicart ya están listos; en el workshop solo se inserta el bloque `free-shipping-bar`. Busca los comentarios `WORKSHOP` para saber dónde va cada cosa:
 
 | Archivo | Qué se agrega |
 | --- | --- |
