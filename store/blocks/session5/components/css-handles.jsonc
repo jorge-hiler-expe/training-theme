@@ -1,0 +1,54 @@
+{
+  // CSS handles and blockClass: two instances of the same block.
+  // Without blockClass:  .container  .title  .button ...
+  // With "promo":        .container  .container--promo  .title--promo ...
+  // The handle without blockClass is always there, so a rule on .title
+  // reaches both banners and a rule on .title--promo reaches only one.
+  "flex-layout.row#s5-handles-title": {
+    "children": ["rich-text#s5-handles-title"],
+    "props": {
+      "blockClass": "section"
+    }
+  },
+
+  "rich-text#s5-handles-title": {
+    "props": {
+      "text": "## CSS handles and blockClass\nSame block, two instances: only the second one has blockClass \"promo\".",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "section-title"
+    }
+  },
+
+  "flex-layout.row#s5-handles": {
+    "children": ["training-banner#s5-default", "training-banner#s5-promo"],
+    "props": {
+      "blockClass": "section",
+      "colGap": 5
+    }
+  },
+
+  // 1. No blockClass: only the generic handles
+  "training-banner#s5-default": {
+    "props": {
+      "title": "Banner without blockClass",
+      "description": "Styled only by the generic handles (.container, .title).",
+      "buttonText": "See products",
+      "buttonLink": "/s",
+      "variant": "light"
+    }
+  },
+
+  // 2. blockClass "promo": generic handles + handles with --promo.
+  // variant "dark" also adds the modifier .container--dark (applyModifiers).
+  "training-banner#s5-promo": {
+    "props": {
+      "blockClass": "promo",
+      "title": "Banner with blockClass \"promo\"",
+      "description": "Same component, styled with .container--promo and .title--promo.",
+      "buttonText": "See offers",
+      "buttonLink": "/s",
+      "variant": "dark"
+    }
+  }
+}

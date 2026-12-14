@@ -1,0 +1,82 @@
+{
+  // GraphQL in React:
+  // - featured-product: custom query (react-apollo useQuery + product.gql)
+  // - quick-add-to-cart: hook of vtex.order-items, updates the minicart
+  // - quick-add-to-cart-mutation: checkout mutation by hand + setOrderForm
+  // The slug and the SKU belong to the experimentality account:
+  // change them for a product of the account where you link.
+  "flex-layout.row#s5-graphql-title": {
+    "children": ["rich-text#s5-graphql-title"],
+    "props": {
+      "blockClass": "section"
+    }
+  },
+
+  "rich-text#s5-graphql-title": {
+    "props": {
+      "text": "## Queries and mutations\nA custom query, the add-to-cart hook and the same mutation run by hand.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "section-title"
+    }
+  },
+
+  "flex-layout.row#s5-graphql": {
+    "children": ["flex-layout.col#s5-query", "flex-layout.col#s5-mutations"],
+    "props": {
+      "blockClass": "section",
+      "colGap": 7
+    }
+  },
+
+  "flex-layout.col#s5-query": {
+    "children": ["featured-product#s5"]
+  },
+
+  "featured-product#s5": {
+    "props": {
+      "title": "Featured product (custom query)",
+      "slug": "utensilios-cocina"
+    }
+  },
+
+  "flex-layout.col#s5-mutations": {
+    "children": [
+      "rich-text#s5-hook",
+      "quick-add-to-cart#s5",
+      "rich-text#s5-mutation",
+      "quick-add-to-cart-mutation#s5"
+    ],
+    "props": {
+      "rowGap": 3
+    }
+  },
+
+  "rich-text#s5-hook": {
+    "props": {
+      "text": "**1. Hook** `OrderItems.useOrderItems().addItems`: the minicart updates on its own."
+    }
+  },
+
+  "quick-add-to-cart#s5": {
+    "props": {
+      "skuId": "952677",
+      "seller": "1"
+    }
+  },
+
+  "rich-text#s5-mutation": {
+    "props": {
+      "text": "**2. Own mutation** `useMutation(MutationAddToCart)` + `setOrderForm`."
+    }
+  },
+
+  // Same handles as quick-add-to-cart: blockClass "mutation" tells them apart
+  "quick-add-to-cart-mutation#s5": {
+    "props": {
+      "blockClass": "mutation",
+      "skuId": "952677",
+      "seller": "1"
+    }
+  }
+}

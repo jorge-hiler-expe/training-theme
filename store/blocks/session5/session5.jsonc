@@ -1,0 +1,12 @@
+{
+  // Session 5 examples ("/session-5", declared in store/routes.json).
+  // Each section lives in its own file under ./components.
+  "store.custom#session5": {
+    "blocks": [
+      "flex-layout.row#s5-handles-title", // components/css-handles.jsonc
+      "flex-layout.row#s5-handles",       // components/css-handles.jsonc
+      "flex-layout.row#s5-graphql-title", // components/graphql.jsonc
+      "flex-layout.row#s5-graphql"        // components/graphql.jsonc
+    ]
+  }
+}

@@ -1,5 +1,8 @@
 {
   "store.custom#cities": {
     "path": "/cities"
+  },
+  "store.custom#session5": {
+    "path": "/session-5"
   }
 }

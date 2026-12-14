@@ -1,6 +1,6 @@
 # training-theme
 
-Store theme de la capacitación VTEX IO de Sirena: home, PDP, búsqueda, header con minicart, footer y una página propia (`/cities`).
+Store theme de la capacitación VTEX IO de Sirena: home, PDP, búsqueda, header con minicart, footer y páginas propias (`/cities` y `/session-5`).
 
 - **Builders:** `store`, `styles`, `assets`
 - **Vendor:** `experimentality`. Cámbialo por el nombre de la cuenta donde vas a linkear.
@@ -11,7 +11,7 @@ training-theme/
 ├── manifest.json
 ├── assets/images/           Banner y logo
 ├── store/
-│   ├── routes.json          Ruta propia: /cities → store.custom#cities
+│   ├── routes.json          Rutas propias: /cities y /session-5
 │   └── blocks/
 │       ├── header/          Logo, buscador y minicart (components/minicart.jsonc)
 │       ├── footer/          Footer básico
@@ -19,6 +19,7 @@ training-theme/
 │       ├── product/         store.product (PDP)
 │       ├── search/          store.search (búsqueda y categorías)
 │       ├── cities/          store.custom#cities con city-list
+│       ├── session5/        store.custom#session5: blockClass, query propia y agregar al carrito
 │       └── shared/          Tarjeta de producto compartida
 └── styles/css/              Una carpeta por página y un CSS por app ({vendor}.{app}.css)
 ```
@@ -35,7 +36,7 @@ vtex use tunombre
 vtex link
 ```
 
-Páginas: `/` (home), `/{producto}/p` (PDP), `/s?q=termino` (búsqueda) y `/cities`.
+Páginas: `/` (home), `/{producto}/p` (PDP), `/s?q=termino` (búsqueda), `/cities` y `/session-5` (ejemplos de la sesión 5).
 
 ## Si cambias el vendor
 

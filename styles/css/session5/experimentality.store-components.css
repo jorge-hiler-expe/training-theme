@@ -1,0 +1,60 @@
+/*
+ * Session 5: CSS handles, modifiers and blockClass for the blocks of
+ * experimentality.store-components. File name = {vendor}.{app}.css
+ * of the app that owns the handles.
+ */
+
+/* Generic handle: reaches EVERY training-banner of the store */
+.title {
+  letter-spacing: -0.5px;
+}
+
+/* blockClass "promo": only the instance with "blockClass": "promo" */
+.container--promo {
+  border: 3px solid #0bbef0;
+  box-shadow: 0 8px 24px rgba(16, 31, 56, 0.2);
+}
+
+.title--promo {
+  color: #0bbef0;
+  text-transform: uppercase;
+}
+
+.button--promo {
+  background-color: #0bbef0;
+  color: #101f38;
+}
+
+/* Modifier from applyModifiers(handles.container, variant) */
+.container--dark {
+  background-color: #101f38;
+}
+
+/* Featured product (custom query) */
+.featuredProductTitle {
+  color: #101f38;
+}
+
+.featuredProductPrice {
+  color: #066984;
+  font-weight: 700;
+}
+
+/* Quick add to cart: one modifier per status (idle, loading, added, error) */
+.quickAddToCart--loading .quickAddToCartButton {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.quickAddToCart--added .quickAddToCartFeedback {
+  color: #2e7d32;
+}
+
+.quickAddToCart--error .quickAddToCartFeedback {
+  color: #c62828;
+}
+
+/* Same handles, other instance: blockClass "mutation" */
+.quickAddToCartButton--mutation {
+  border: 2px dashed #066984;
+}
