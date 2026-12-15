@@ -1,5 +1,8 @@
 {
-  // WORKSHOP · Bloque 1: declare "storeWrapper" here, with the prop
-  // CustomContext pointing to the gift-provider block of
-  // experimentality.store-components. It wraps every page (header included).
+  // WORKSHOP · Bloque 1: wraps every page of the store (header included)
+  // with the gift context. storeWrapper is the global "around"; its
+  // CustomContext slot comes from the code of vtex.store.
+  "storeWrapper": {
+    "props": { "CustomContext": "gift-provider" }
+  }
 }

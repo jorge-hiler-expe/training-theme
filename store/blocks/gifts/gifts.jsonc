@@ -1,13 +1,59 @@
 {
-  // WORKSHOP · Bloque 2: gift campaign landing ("/regalos").
-  //
-  // What goes here:
-  // - "store.custom#gifts": the template, with parent { "header": "header#gifts" }
-  //   and the blocks of the page (hero + the home shelf flex-layout.row#home-shelf).
-  // - "header#gifts": the campaign header (logo#header, a rich-text,
-  //   gift-notice#header and minicart.v2#header).
-  // - The hero: a title and the "gift-mode-toggle" button.
-  //
-  // WORKSHOP · Bloque 2: also add "store.custom#gifts" with the path "/regalos"
-  // to store/routes.json (pure JSON: it does not accept comments).
+  // WORKSHOP · Bloque 2: gift campaign landing ("/regalos", declared in
+  // store/routes.json). parent swaps the header only on this template.
+  "store.custom#gifts": {
+    "parent": { "header": "header#gifts" },
+    "blocks": [
+      "flex-layout.row#gifts-hero",
+      "flex-layout.row#home-shelf" // home/components/product-shelf.jsonc
+    ]
+  },
+
+  // Campaign header: reuses the blocks of the global header
+  "header#gifts": {
+    "blocks": ["header-layout.desktop#gifts", "header-layout.mobile#gifts"]
+  },
+
+  "header-layout.desktop#gifts": {
+    "children": ["flex-layout.row#header-gifts"]
+  },
+
+  "header-layout.mobile#gifts": {
+    "children": ["flex-layout.row#header-gifts"]
+  },
+
+  "flex-layout.row#header-gifts": {
+    "children": [
+      "logo#header",
+      "rich-text#header-gifts",
+      "gift-notice#header",
+      "minicart.v2#header"
+    ],
+    "props": {
+      "blockClass": "headerGifts",
+      "preventHorizontalStretch": true,
+      "colSizing": "auto"
+    }
+  },
+
+  "rich-text#header-gifts": {
+    "props": {
+      "text": "**Modo regalo** · Escribe tu dedicatoria en el carrito",
+      "blockClass": "headerGifts"
+    }
+  },
+
+  // Hero: title and the button that turns the gift mode on and off
+  "flex-layout.row#gifts-hero": {
+    "children": ["rich-text#gifts-title", "gift-mode-toggle"],
+    "props": {
+      "blockClass": "giftsHero"
+    }
+  },
+
+  "rich-text#gifts-title": {
+    "props": {
+      "text": "## Regalos que llegan con tu dedicatoria"
+    }
+  }
 }

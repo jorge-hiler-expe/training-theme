@@ -4,7 +4,7 @@
   "product-summary.shelf#default": {
     "children": [
       "product-summary-image#default",
-      // WORKSHOP · Bloque 2: insert "gift-notice#shelf" here, after the image
+      "gift-notice#shelf", // WORKSHOP · Bloque 2: "Ideal para regalar"
       "product-summary-name",
       "product-summary-space",
       "product-list-price",
@@ -22,7 +22,10 @@
       "aspectRatio": "1:1",
       "maxHeight": 240
     }
-  }
+  },
 
-  // WORKSHOP · Bloque 2: declare the gift-notice#shelf instance here (prop variant)
+  // WORKSHOP · Bloque 2: same card in the home shelf, search and categories
+  "gift-notice#shelf": {
+    "props": { "variant": "shelf" }
+  }
 }

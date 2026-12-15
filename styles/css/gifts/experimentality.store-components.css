@@ -1,6 +1,40 @@
-/* WORKSHOP · Bloque 2: styles for the gift notices and the /regalos button.
+/* WORKSHOP · Bloque 2: gift notices and the /regalos button.
    The file name is {vendor}.{app} of the app that owns the blocks:
-   rename it if you change the vendor of store-components.
-   Handles: giftNotice with the modifiers giftNotice--header,
-   giftNotice--shelf, giftNotice--pdp and giftNotice--minicart (block 3),
-   giftNoticeRemove (block 3) and giftToggle. */
+   rename it if you change the vendor of store-components. */
+
+/* Every reader: one handle, one modifier per variant */
+.giftNotice {
+  font-weight: 600;
+}
+
+/* Header (global and /regalos) */
+.giftNotice--header {
+  white-space: nowrap;
+}
+
+/* Product card: home shelf, search and categories */
+.giftNotice--shelf {
+  letter-spacing: 0.2px;
+}
+
+/* PDP, under the price */
+.giftNotice--pdp {
+  border-style: dashed;
+  font-weight: 400;
+}
+
+/* Minicart strip with "Quitar" (block 3) */
+.giftNotice--minicart {
+  border-bottom: 1px dashed #0bbef0;
+}
+
+.giftNoticeRemove {
+  font-size: inherit;
+  padding: 0;
+}
+
+/* /regalos button */
+.giftToggle:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

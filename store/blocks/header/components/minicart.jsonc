@@ -22,8 +22,7 @@
   "minicart-base-content#header": {
     "blocks": ["minicart-empty-state#header"],
     "children": [
-      // WORKSHOP · Bloque 3 (S7): insert "gift-notice#minicart" here,
-      // as the very first child (gift mode strip with "Quitar").
+      "gift-notice#minicart", // WORKSHOP · Bloque 3 (S7): gift mode strip with "Quitar"
       // WORKSHOP · Paso 2: insert "free-shipping-bar#minicart" here,
       // as the first child, so the bar shows above the products.
       "minicart-product-list#header",
@@ -35,8 +34,11 @@
   // with its initial props (threshold, messages). The block comes from
   // experimentality.store-components, already listed in manifest.json.
 
-  // WORKSHOP · Bloque 3 (S7): declare the gift-notice#minicart instance here
-  // (prop variant).
+  // WORKSHOP · Bloque 3 (S7): gift mode strip, only visible when the cart has
+  // items (the content is drawn only then) and the gift mode is on
+  "gift-notice#minicart": {
+    "props": { "variant": "minicart" }
+  },
 
   // Items in the cart (product-list comes from vtex.product-list)
   "minicart-product-list#header": {

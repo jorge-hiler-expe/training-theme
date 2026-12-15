@@ -23,8 +23,7 @@
     "children": [
       "logo#header",
       "search-bar#header",
-      // WORKSHOP · Bloque 1: insert "gift-notice#header" here,
-      // between the search bar and the minicart.
+      "gift-notice#header", // WORKSHOP · Bloque 1: gift mode notice
       "minicart.v2#header"
     ],
     "props": {
@@ -48,10 +47,13 @@
       "placeholder": "Search products",
       "blockClass": "header"
     }
+  },
+
+  // WORKSHOP · Bloque 1: reader of the gift context (experimentality.store-components).
+  // Also used by header#gifts in gifts/gifts.jsonc.
+  "gift-notice#header": {
+    "props": { "variant": "header" }
   }
 
   // "minicart.v2#header" is declared in components/minicart.jsonc
-
-  // WORKSHOP · Bloque 1: declare the gift-notice#header instance here
-  // (prop variant). The block comes from experimentality.store-components.
 }

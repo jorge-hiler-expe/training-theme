@@ -4,5 +4,8 @@
   },
   "store.custom#session5": {
     "path": "/session-5"
+  },
+  "store.custom#gifts": {
+    "path": "/regalos"
   }
 }
