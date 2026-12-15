@@ -4,6 +4,7 @@
   "product-summary.shelf#default": {
     "children": [
       "product-summary-image#default",
+      // WORKSHOP · Bloque 2: insert "gift-notice#shelf" here, after the image
       "product-summary-name",
       "product-summary-space",
       "product-list-price",
@@ -22,4 +23,6 @@
       "maxHeight": 240
     }
   }
+
+  // WORKSHOP · Bloque 2: declare the gift-notice#shelf instance here (prop variant)
 }

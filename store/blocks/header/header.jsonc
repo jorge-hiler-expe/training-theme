@@ -20,7 +20,13 @@
   },
 
   "flex-layout.row#header": {
-    "children": ["logo#header", "search-bar#header", "minicart.v2#header"],
+    "children": [
+      "logo#header",
+      "search-bar#header",
+      // WORKSHOP · Bloque 1: insert "gift-notice#header" here,
+      // between the search bar and the minicart.
+      "minicart.v2#header"
+    ],
     "props": {
       "blockClass": "header",
       "preventHorizontalStretch": true,
@@ -45,4 +51,7 @@
   }
 
   // "minicart.v2#header" is declared in components/minicart.jsonc
+
+  // WORKSHOP · Bloque 1: declare the gift-notice#header instance here
+  // (prop variant). The block comes from experimentality.store-components.
 }

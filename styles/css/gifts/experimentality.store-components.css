@@ -1,0 +1,6 @@
+/* WORKSHOP · Bloque 2: styles for the gift notices and the /regalos button.
+   The file name is {vendor}.{app} of the app that owns the blocks:
+   rename it if you change the vendor of store-components.
+   Handles: giftNotice with the modifiers giftNotice--header,
+   giftNotice--shelf, giftNotice--pdp and giftNotice--minicart (block 3),
+   giftNoticeRemove (block 3) and giftToggle. */

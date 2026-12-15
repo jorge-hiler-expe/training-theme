@@ -56,3 +56,20 @@ Este theme es el punto de partida del workshop. Header, footer, home y minicart 
 | `styles/css/header/experimentality.store-components.css` | Los estilos de la barra con CSS handles (Paso 5). |
 
 La guía paso a paso es `Sesion-04-Workshop-Barra-Envio-Gratis.pdf`.
+
+## Workshop S7: modo regalo
+
+Punto de partida del workshop de la sesión 7. Busca los comentarios `WORKSHOP · Bloque N`. La guía es `Sesion-07-Workshop-Modo-Regalo.pdf`.
+
+| Archivo | Qué se agrega |
+| --- | --- |
+| `store/blocks/global.jsonc` | `storeWrapper` con `CustomContext: gift-provider` (Bloque 1). |
+| `store/blocks/header/header.jsonc` | `gift-notice#header` entre el buscador y el minicart (Bloque 1). |
+| `store/blocks/shared/product-summary.jsonc` | `gift-notice#shelf` después de la imagen (Bloque 2). |
+| `store/blocks/product/components/product-main.jsonc` | `gift-notice#pdp` bajo `product-selling-price` (Bloque 2). |
+| `store/routes.json` | **Bloque 2:** `"store.custom#gifts": { "path": "/regalos" }`. Es JSON puro y no admite comentarios: el recordatorio está aquí y en `gifts/gifts.jsonc`. |
+| `store/blocks/gifts/gifts.jsonc` | La plantilla `/regalos` con `parent` y `header#gifts`, y el hero con `gift-mode-toggle` (Bloque 2). |
+| `store/blocks/header/components/minicart.jsonc` | `gift-notice#minicart` como primer child de `minicart-base-content#header` (Bloque 3). |
+| `styles/css/gifts/` | Estilos de los avisos y del botón (Bloque 2). |
+
+Sin dependencias nuevas.

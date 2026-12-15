@@ -30,6 +30,7 @@
       "product-short-name",                 // custom block from experimentality.store-components
       "product-list-price",
       "product-selling-price",
+      // WORKSHOP · Bloque 2: insert "gift-notice#pdp" here, under the price
       "sku-selector",
       "product-quantity",
       "add-to-cart-button"
@@ -39,4 +40,6 @@
       "rowGap": 3
     }
   }
+
+  // WORKSHOP · Bloque 2: declare the gift-notice#pdp instance here (prop variant)
 }

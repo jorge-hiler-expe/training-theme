@@ -1,0 +1,5 @@
+{
+  // WORKSHOP · Bloque 1: declare "storeWrapper" here, with the prop
+  // CustomContext pointing to the gift-provider block of
+  // experimentality.store-components. It wraps every page (header included).
+}

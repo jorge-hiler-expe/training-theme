@@ -1,0 +1,13 @@
+{
+  // WORKSHOP · Bloque 2: gift campaign landing ("/regalos").
+  //
+  // What goes here:
+  // - "store.custom#gifts": the template, with parent { "header": "header#gifts" }
+  //   and the blocks of the page (hero + the home shelf flex-layout.row#home-shelf).
+  // - "header#gifts": the campaign header (logo#header, a rich-text,
+  //   gift-notice#header and minicart.v2#header).
+  // - The hero: a title and the "gift-mode-toggle" button.
+  //
+  // WORKSHOP · Bloque 2: also add "store.custom#gifts" with the path "/regalos"
+  // to store/routes.json (pure JSON: it does not accept comments).
+}
