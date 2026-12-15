@@ -1,5 +1,5 @@
 {
-  // WORKSHOP · Bloque 2: gift campaign landing ("/regalos", declared in
+  // WORKSHOP · Bloque 2: gift campaign landing ("/modo-regalo", declared in
   // store/routes.json). parent swaps the header only on this template.
   "store.custom#gifts": {
     "parent": { "header": "header#gifts" },

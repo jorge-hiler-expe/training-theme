@@ -67,8 +67,8 @@ Punto de partida del workshop de la sesión 7. Busca los comentarios `WORKSHOP �
 | `store/blocks/header/header.jsonc` | `gift-notice#header` entre el buscador y el minicart (Bloque 1). |
 | `store/blocks/shared/product-summary.jsonc` | `gift-notice#shelf` después de la imagen (Bloque 2). |
 | `store/blocks/product/components/product-main.jsonc` | `gift-notice#pdp` bajo `product-selling-price` (Bloque 2). |
-| `store/routes.json` | **Bloque 2:** `"store.custom#gifts": { "path": "/regalos" }`. Es JSON puro y no admite comentarios: el recordatorio está aquí y en `gifts/gifts.jsonc`. |
-| `store/blocks/gifts/gifts.jsonc` | La plantilla `/regalos` con `parent` y `header#gifts`, y el hero con `gift-mode-toggle` (Bloque 2). |
+| `store/routes.json` | **Bloque 2:** `"store.custom#gifts": { "path": "/modo-regalo" }`. Es JSON puro y no admite comentarios: el recordatorio está aquí y en `gifts/gifts.jsonc`. |
+| `store/blocks/gifts/gifts.jsonc` | La plantilla `/modo-regalo` con `parent` y `header#gifts`, y el hero con `gift-mode-toggle` (Bloque 2). |
 | `store/blocks/header/components/minicart.jsonc` | `gift-notice#minicart` como primer child de `minicart-base-content#header` (Bloque 3). |
 | `styles/css/gifts/` | Estilos de los avisos y del botón (Bloque 2). |
 
