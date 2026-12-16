@@ -1,0 +1,55 @@
+{
+  // WORKSHOP · Bloque 5: simple order placed page (/checkout/orderPlaced).
+  // Native blocks of vtex.order-placed plus the gift block of store-components.
+  "store.orderplaced": {
+    "children": ["order-placed"]
+  },
+
+  "order-placed": {
+    "blocks": ["op-header", "op-order"]
+  },
+
+  "op-header": {
+    "children": ["op-section#confirmation", "op-summary-section"]
+  },
+
+  "op-section#confirmation": {
+    "props": { "name": "confirmation", "marginBottom": 9, "borderless": true },
+    "children": [
+      "op-confirmation-icon",
+      "op-confirmation-title",
+      "op-confirmation-message"
+    ]
+  },
+
+  // One op-order per order of the group: gift-order-summary reads its orderId
+  "op-order": {
+    "children": [
+      "flex-layout.row#order-header",
+      "gift-order-summary",
+      "op-order-customer",
+      "op-section#payments",
+      "op-section#delivery-packages",
+      "op-order-total"
+    ]
+  },
+
+  "flex-layout.row#order-header": {
+    "props": { "fullWidth": true, "colSizing": "auto", "colGap": 5, "marginBottom": 5 },
+    "children": ["flex-layout.col#order-header-info"]
+  },
+
+  "flex-layout.col#order-header-info": {
+    "children": ["op-order-number", "op-order-datetime"]
+  },
+
+  "op-section#payments": {
+    "props": { "name": "paymentMethods" },
+    "children": ["op-order-payment"]
+  },
+
+  "op-section#delivery-packages": {
+    "props": { "name": "deliveryPackages" },
+    "children": ["op-order-delivery-packages"]
+  }
+}
